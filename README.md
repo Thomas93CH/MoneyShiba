@@ -4,7 +4,7 @@ This is a static, multi-page HTML/CSS/JavaScript prototype. It is a design and l
 
 ## What is included
 - `index.html` — homepage
-- `budgeting.html`, `investing.html`, `pillar-3a.html`, `insurance.html`, `retirement.html`, `swiss-financial-system.html` — topic landing pages
+- `budgeting.html`, `investing.html`, `pillar-3a.html`, `ETF.html` — topic landing pages
 - `css/style.css` — shared design, layout, colors and responsive rules
 - `js/script.js` — small mobile navigation interaction and dynamic year
 - `images/moneyshiba-logo.webp` — your supplied logo
