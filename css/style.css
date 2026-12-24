@@ -10,8 +10,8 @@
     --orange-dark:#dc7d13;
     --cream:#fff7e9;
     --paper:#fffdfa;
-    --ink:#1e2938;
-    --muted:#657184;
+    --ink:#061d3b;
+    --muted:#526174;
     --line:#e8e4dc;
     --white:#fff;
     --shadow:0 16px 45px rgba(6,29,59,.08);
@@ -495,17 +495,59 @@ img
 {
     padding-left:22px;
 }
+/* # CALLOUTS: shared layout plus four semantic colour variants */
+.callout,
 .sample-callout
 {
-    background:#fff7e9;
-    border-left:4px solid var(--orange);
+    --callout-bg:#fff7e9;
+    --callout-accent:var(--orange);
+    background:var(--callout-bg);
+    border-left:4px solid var(--callout-accent);
     padding:18px 20px;
     border-radius:0 14px 14px 0;
     margin:24px 0;
+    color:var(--ink);
 }
+.callout strong,
 .sample-callout strong
 {
+    display:block;
     color:var(--navy);
+    margin-bottom:5px;
+}
+.callout-definition
+{
+    --callout-bg:#eef3fa;
+    --callout-accent:#376a9e;
+}
+.callout-tool
+{
+    --callout-bg:#edf5ef;
+    --callout-accent:#43845b;
+}
+.callout-personal
+{
+    --callout-bg:#fff3e5;
+    --callout-accent:#dc8b27;
+}
+.callout-research
+{
+    --callout-bg:#f3eff9;
+    --callout-accent:#8061a6;
+}
+.callout-label
+{
+    display:inline-block;
+    margin-bottom:7px;
+    color:var(--callout-accent);
+    font-size:.7rem;
+    font-weight:850;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+}
+.callout p:last-child
+{
+    margin-bottom:0;
 }
 .side-card
 {
